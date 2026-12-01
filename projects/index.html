@@ -24,7 +24,6 @@ description: Meet the talented individuals who make our research possible.
             <a href="{{ member.url|relative_url }}" class="member-card__name">
               <img class="lazy" data-src="{{ member.image|relative_url }}" alt="{{ member.name }}, {{ member.position }}, {{ member.pronouns }}">
             </a>
-          </article>
           <div class="project__info">
             {% if member.position %}
               <div class="member-card__label">{{ member.position }}</div>
@@ -36,8 +35,14 @@ description: Meet the talented individuals who make our research possible.
             {%if member.bio %}
               <div class="member-card__bio">{{ member.bio }}</div>
             {% endif %}
+            </div>
           </div>
         </article>
+        {% assign relatedCount = relatedCount | plus: 1 %}
+        {% if relatedCount == 4 %}
+          {% break %}
+        {% endif %}
+        {%endif %}
       {% endfor %}
     {% endif %}
   </div>
