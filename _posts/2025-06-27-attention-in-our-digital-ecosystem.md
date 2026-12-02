@@ -8,13 +8,11 @@ image_caption: 'Photo by [Caleb George](https://unsplash.com/photos/green-and-br
 tags: [Digital Environment]
 ---
 
-Writing is a profound form of artistic expression that complements visual arts. For artists, designers, and thinkers, writing serves as a tool for self-discovery, storytelling, and communication. It allows us to articulate our thoughts, document our journeys, and connect with others on a deeper level. Keeping a creative journal is a powerful practice. It allows for documenting thoughts, ideas, and experiences, providing a space for reflection and growth. Regular journaling helps in clarifying complex ideas and tracking our creative evolution over time.
+## Abstract
 
-## Writing can be integrated with other art forms
+Advances in the portability of digital media devices and the sophistication of digital media platforms have dramatically changed how we engage with media content and the degree to which we media multitask in everyday life. While a large body of research on dual-tasking has laid the foundation for our understanding of media multitasking, research has only begun to explore the voluntary and dynamic factors that account for how we simultaneously engage with media-based sources. Here, we consider recent studies assessing non-required instances of media multitasking and propose that this behaviour can be best understood through an interactive model that operates along a core temporal dimension, varying from stable to transient, and contains cognitive architectural, dispositional, metacognitive, task-valuation, and environmental components that drive media multitasking behaviours. By detailing how each of these five components heightens or reduces an individual’s likelihood of engaging in media multitasking, we showcase the utility of the interactive model in guiding future research and accounting for the dynamic ways this behaviour is embedded within our real and digital lives.
 
-Writing can help clarify complex ideas and concepts. It forces us to organize our thoughts and articulate our visions clearly. This process of articulation often leads to new insights and deeper understanding of our work and ourselves.
-
-Writing also serves as a medium for exploring and expressing our inner thoughts and emotions. It provides a safe space for introspection and self-exploration. Through writing, we can process our feelings, confront our fears, and celebrate our achievements.
+Keywords: Media Multitasking, Attention, Interactive model, Dual-tasking, Digital Media
 
 > "Design is not just what it looks like and feels like. Design is how it works."
 
@@ -27,7 +25,7 @@ Writing can be a therapeutic and healing process. It allows us to confront and p
     <img src="/images/02-1.jpg" loading="lazy" alt="Abstract">
     <img src="/images/02-2.jpg" loading="lazy" alt="Abstract">
   </div>
-  <em>Gallery / <a href="https://unsplash.com/" target="_blank">Unsplash</a></em>
+  <em>Gallery / <a href="https://link.springer.com/article/10.3758/s13423-025-02722-5" target="_blank">Unsplash</a></em>
 </div>
 
 The editing process is a crucial phase of writing. Revising and refining our work ensures clarity, coherence, and impact. Editing involves more than just correcting errors. It requires a critical eye to enhance the overall structure and flow of the text.
