@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Attention in our digital ecosystem: The five interactive components that drive media multitasking
+title: Attention in our digital ecosystem, The five interactive components that drive media multitasking
 description: Let’s face it, we all scroll through our phones while watching TV. Our latest review proposes a model that predicts when we’re likely to engage in media multitasking by accounting for both stable and changing influences, offering a promising approach.
 date: 2025-06-27
 image: '/images/02.jpg'
