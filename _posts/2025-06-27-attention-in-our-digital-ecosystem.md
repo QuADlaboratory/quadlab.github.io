@@ -18,15 +18,7 @@ Keywords: Media Multitasking, Attention, Interactive model, Dual-tasking, Digita
 
 > "What are the principal levels of influence that give rise to media multitasking?"
 
-The act of writing requires discipline and dedication. Setting aside regular time for writing helps in developing a consistent practice. This discipline fosters creativity and ensures that we continually engage with our ideas and projects. Collaboration in writing can lead to exciting and innovative outcomes. Working with other writers, editors, and creatives allows for the exchange of ideas, constructive feedback, and the blending of different perspectives. Collaborative writing projects can result in richer and more diverse works.
-
-Writing can be a therapeutic and healing process. It allows us to confront and process difficult emotions, gain perspective, and find solace. Therapeutic writing, such as journaling, can be a powerful tool for mental health and well-being.
-
-<div class="gallery-box">
-  <div class="gallery">
-    <img src="/images/02-1.jpg" loading="lazy" alt="Abstract">
-    <img src="/images/02-2.jpg" loading="lazy" alt="Abstract">
   </div>
-  <h3 href="https://link.springer.com/article/10.3758/s13423-025-02722-5" target="_blank">Read more here!</h3>
+  <a href="https://link.springer.com/article/10.3758/s13423-025-02722-5"> Read more here! </a>
 </div>
 
