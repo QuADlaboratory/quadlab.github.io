@@ -1,11 +1,13 @@
 ---
 layout: post
-title: Attention in our digital ecosystem. The five interactive components that drive media multitasking
+title: How does individual differences and the environment effect digital distraction?
 description: Let’s face it, we all scroll through our phones while watching TV. Our latest review proposes a model that predicts when we’re likely to engage in media multitasking by accounting for both stable and changing influences, offering a promising approach.
 date: 2025-06-27
 image: '/images/attention-ecosystem.png'
 tags: [Digital Environment]
 ---
+
+<h1> Attention in our digital ecosystem. The five interactive components that drive media multitasking </h1>
 
 ## Abstract
 
