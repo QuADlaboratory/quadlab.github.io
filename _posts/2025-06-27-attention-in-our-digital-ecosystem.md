@@ -18,7 +18,5 @@ Keywords: Media Multitasking, Attention, Interactive model, Dual-tasking, Digita
 
 > "What are the principal levels of influence that give rise to media multitasking?"
 
-  </div>
-  <a href="https://link.springer.com/article/10.3758/s13423-025-02722-5"> Read more here! </a>
-</div>
+<a href="https://link.springer.com/article/10.3758/s13423-025-02722-5"> Read more here! </a>
 
