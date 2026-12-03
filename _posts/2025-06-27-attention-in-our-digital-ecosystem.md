@@ -27,8 +27,6 @@ Writing can be a therapeutic and healing process. It allows us to confront and p
     <img src="/images/02-1.jpg" loading="lazy" alt="Abstract">
     <img src="/images/02-2.jpg" loading="lazy" alt="Abstract">
   </div>
-  <em>Gallery / <a href="https://link.springer.com/article/10.3758/s13423-025-02722-5" target="_blank">Article</a></em>
+  <h3 href="https://link.springer.com/article/10.3758/s13423-025-02722-5" target="_blank">Read more here!</h3>
 </div>
 
-The editing process is a crucial phase of writing. Revising and refining our work ensures clarity, coherence, and impact. Editing involves more than just correcting errors. It requires a critical eye to enhance the overall structure and flow of the text.
-Writing about our creative process and projects provides valuable insights and documentation. It allows us to share our journey with others, reflecting on our experiences, challenges, and achievements. This practice can also serve as a source of inspiration and learning for fellow creatives.
