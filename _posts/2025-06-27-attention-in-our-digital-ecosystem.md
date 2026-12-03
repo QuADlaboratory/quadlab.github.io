@@ -3,12 +3,12 @@ layout: post
 title: What factors influence how much we engage in media multitasking?
 description: Let’s face it, we all scroll through our phones while watching TV. Our latest review proposes a model that predicts when we’re likely to engage in media multitasking by accounting for both stable and changing influences, offering a promising approach.
 date: 2025-06-27
-image: '/images/attention-ecosystem.png'
+image: '/images/digital-ecosystem.jpg'
 tags: [Digital Environment]
 ---
 
-<h1> Attention in our digital ecosystem. The five interactive components that drive media multitasking </h1>
-<h2> Allison C. Drody, Effie J. Pereira & Daniel Smilek</h2>
+<h1> Attention in our digital ecosystem: The five interactive components that drive media multitasking </h1>
+<h3> Allison C. Drody, Effie J. Pereira & Daniel Smilek</h3>
 
 ## Abstract
 
@@ -32,13 +32,3 @@ Writing can be a therapeutic and healing process. It allows us to confront and p
 
 The editing process is a crucial phase of writing. Revising and refining our work ensures clarity, coherence, and impact. Editing involves more than just correcting errors. It requires a critical eye to enhance the overall structure and flow of the text.
 Writing about our creative process and projects provides valuable insights and documentation. It allows us to share our journey with others, reflecting on our experiences, challenges, and achievements. This practice can also serve as a source of inspiration and learning for fellow creatives.
-
-Writing can also be a means of advocacy and activism. It allows us to raise awareness, share our perspectives, and inspire change. Through our words, we can contribute to important conversations and amplify voices that need to be heard.
-
-
-The digital age offers numerous platforms and opportunities for writers. Blogging, social media, and online publications provide accessible and immediate ways to share our work with a global audience. Embracing these digital tools enhances our reach and impact.
-Writing retreats and residencies offer dedicated time and space for deep focus and creative immersion. These opportunities provide a supportive environment for intensive writing and the chance to connect with other writers and creatives.
-
-Writing prompts and exercises can spark creativity and overcome writer's block. These tools encourage us to think outside the box and explore new ideas. Regular practice with prompts keeps our writing fresh and dynamic.
-
-Writing for different audiences requires an understanding of their needs and expectations. Tailoring our content to resonate with specific groups, whether it's fellow creatives, clients, or the general public, enhances its relevance and effectiveness.
